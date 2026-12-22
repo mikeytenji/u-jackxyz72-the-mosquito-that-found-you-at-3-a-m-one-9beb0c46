@@ -45,3 +45,9 @@ generic ear buzzing.
 ```sh
 python3 main.py
 ```
+
+With a custom output directory:
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+```
