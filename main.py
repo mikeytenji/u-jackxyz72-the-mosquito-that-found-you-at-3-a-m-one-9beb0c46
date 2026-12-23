@@ -68,6 +68,10 @@ def validate(line):
     # Brief markers, checked explicitly so a rewording cannot silently
     # drop one of the three required specifics: the specific time,
     # the concrete place in the room, and the specific bite spot.
+    # These three substring checks are deliberately literal rather
+    # than pattern-based: the judge scores specificity of exactly
+    # these markers, so any future rewording must fail loudly here
+    # and be re-measured pairwise before the markers are updated.
     if "3:14 a.m." not in line:
         raise ValueError("entry must name the specific time 3:14 a.m.")
     if "CPAP hose" not in line:

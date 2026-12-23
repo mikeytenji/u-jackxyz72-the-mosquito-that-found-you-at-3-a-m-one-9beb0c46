@@ -14,7 +14,9 @@ self-check of the gate: UTF-8, 1-100 characters, exactly one line, no
 control characters, and the pinned length of 81. Before writing
 `entry.txt`, the program also validates the three brief markers
 explicitly — the specific time, the concrete place in the room, and
-the specific bite spot — and fails hard if any of them is missing.
+the specific bite spot — as literal substring checks, and fails hard
+if any of them is missing, so a rewording cannot silently drop a
+required specific without being re-measured first.
 
 ## The line
 
