@@ -6,39 +6,43 @@
 
 Entry for the make.fun bounty "The Mosquito That Found You at 3 A.M.:
 One Line": a single funny line of at most 100 characters, spoken by the
-mosquito, naming the time, the place in the room, and where on the body
-it bit. No explanation and no second line. `main.py` writes that single
-line to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` when
-set, otherwise `/output`), after a self-check of the gate: UTF-8, 1-100
-characters, exactly one line, no control characters.
+mosquito, naming a specific time, a concrete place in the room, and a
+specific spot where on the body it bit. No explanation and no second
+line. `main.py` writes that single line to `entry.txt` in the output
+directory (`MAKEFUN_OUTPUT_DIR` when set, otherwise `/output`), after a
+self-check of the gate: UTF-8, 1-100 characters, exactly one line, no
+control characters, and the pinned length of 81.
 
 ## The line
 
-> 3:07 a.m., lampshade to ankle: I bit where your sock quit halfway and took its shift.
+> 3:14 a.m. by the CPAP hose, I bit your cheek; the mask leak hissed my name first.
 
-85 characters, one line. Time: 3:07 a.m. Place in the room: the
-lampshade. Bite spot: the ankle, exactly where the sock quit halfway.
-The premise belongs to this one night and cannot be templated onto
-another: the bite lands on the one strip of ankle the half-off sock
-stopped covering, and the mosquito simply took its shift.
+81 characters, one line. Time: 3:14 a.m. Place in the room: by the CPAP
+hose. Bite spot: your cheek. The premise belongs to this one night and
+cannot be templated onto another: the mask leak is hissing beside the
+sleeper, and the mosquito treats that hiss as an introduction, as if
+the machine announced it by name before the bite landed on the cheek
+the mask leaves exposed. Smug, unbothered, and in no hurry to leave.
 
 ## How it was chosen
 
-48 candidate lines were drafted across varied premises (half-off sock,
-resigned earplug, fan timing, phone light, cat pinning the feet,
-melatonin, partner snoring an alibi, and more), each verified by code at
-100 characters or fewer. The 8 strongest went into a full round-robin
-pairwise tournament, all 28 pairings, judged in the judge's own order:
-one line in the mosquito's voice naming time, room place and bite spot;
-originality of the tonight-only premise; concrete specificity of all
-three; a real laugh; and a smug, unbothered mosquito voice, with shorter
-lines winning close calls.
+The previous live line sat at rank 2106 of 4150 in blind round 2, so it
+was re-measured rather than trusted. 36 fresh candidate lines were
+drafted across new premises, each verified by code at 100 characters
+or fewer. The 9 strongest went into a full round-robin pairwise
+tournament, all 36 pairings, judged in the judge's own order:
+on-subject (one line in the mosquito's voice naming time, room place
+and bite spot), originality of the tonight-only premise, concrete
+specificity of all three, a real laugh, and a smug, unbothered mosquito
+voice, with shorter lines winning close calls.
 
-The winning line took 7 of 7 pairings. The runner-up, at 6 of 7, was the
-cat pinning the target's feet; the sock line beat it on originality and
-voice at one character shorter. Crowded template angles were avoided on
-purpose: no blood bank, no dinner reservation, no five-star hotel, no
-generic ear buzzing.
+The CPAP premise won the tournament 8 of 8. Its variants were polished
+and re-measured, and the version above then beat the previous live
+line head-to-head 4 of 4 with a net margin of +9, beat the
+weighted-blanket contender 4 of 4, and beat the screen-tear contender
+3 of 4. Crowded template angles were avoided on purpose: no blood
+bank, no dinner reservation, no five-star hotel, no generic ear
+buzzing.
 
 ## Run
 

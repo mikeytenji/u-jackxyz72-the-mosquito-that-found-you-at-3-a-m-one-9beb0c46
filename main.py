@@ -4,23 +4,36 @@
 Slug: u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46
 
 The brief asks for one funny line of at most 100 characters, spoken
-by the mosquito that found its target at 3 a.m., naming the time,
-the place in the room and where on the body it bit. No explanation,
-no second line. This program writes that single line to entry.txt
-in the output directory.
+by the mosquito that found its target at 3 a.m., naming a specific
+time, a concrete place in the room and a specific spot where on the
+body it bit. No explanation, no second line. This program writes
+that single line to entry.txt in the output directory.
 """
 
 import os
 
-# The winning line, pinned exactly as measured: 85 characters.
-# Time 3:07 a.m., room place the lampshade, bite spot the ankle
-# exactly where the sock quit halfway. Any rewording needs a fresh
-# pairwise tournament first, so this string stays untouched.
+# The revision line, pinned exactly as measured: 81 characters.
+# Time 3:14 a.m., room place by the CPAP hose, bite spot your cheek.
+# Why this line: the previous live line (lampshade to ankle, sock
+# quit halfway) sat at rank 2106 of 4150 in blind round 2, so it was
+# re-measured instead of trusted. 36 fresh candidates were drafted,
+# the strongest 9 went into a round-robin pairwise tournament of all
+# 36 pairings under the judge brief verbatim (on-subject, tonight-only
+# premise originality, specificity of time plus place plus bite spot,
+# laugh, smug unbothered mosquito voice, shorter wins close calls),
+# and the CPAP premise won 8 of 8. Its variants were polished, and
+# this version then beat the live line head-to-head 4 of 4 with a net
+# margin of +9, beat the weighted-blanket contender 4 of 4, and beat
+# the screen-tear contender 3 of 4. The premise is tonight-only: the
+# mask leak hissing is the mosquito's accomplice, naming it before
+# the bite lands on the one cheek the mask leaves exposed. Any
+# rewording needs a fresh pairwise measurement first, so this string
+# stays untouched.
 LINE = (
-    "3:07 a.m., lampshade to ankle: I bit where your sock quit "
-    "halfway and took its shift."
+    "3:14 a.m. by the CPAP hose, I bit your cheek; the mask leak "
+    "hissed my name first."
 )
-EXPECTED_LENGTH = 85
+EXPECTED_LENGTH = 81
 
 
 def output_dir():
