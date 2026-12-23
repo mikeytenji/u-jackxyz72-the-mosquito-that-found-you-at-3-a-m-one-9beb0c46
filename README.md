@@ -11,7 +11,10 @@ specific spot where on the body it bit. No explanation and no second
 line. `main.py` writes that single line to `entry.txt` in the output
 directory (`MAKEFUN_OUTPUT_DIR` when set, otherwise `/output`), after a
 self-check of the gate: UTF-8, 1-100 characters, exactly one line, no
-control characters, and the pinned length of 81.
+control characters, and the pinned length of 81. Before writing
+`entry.txt`, the program also validates the three brief markers
+explicitly — the specific time, the concrete place in the room, and
+the specific bite spot — and fails hard if any of them is missing.
 
 ## The line
 

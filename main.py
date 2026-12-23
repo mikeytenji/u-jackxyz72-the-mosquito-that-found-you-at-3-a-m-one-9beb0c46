@@ -65,6 +65,15 @@ def validate(line):
         raise ValueError("entry must not have leading or trailing space")
     if not line.strip():
         raise ValueError("entry must not be only white space")
+    # Brief markers, checked explicitly so a rewording cannot silently
+    # drop one of the three required specifics: the specific time,
+    # the concrete place in the room, and the specific bite spot.
+    if "3:14 a.m." not in line:
+        raise ValueError("entry must name the specific time 3:14 a.m.")
+    if "CPAP hose" not in line:
+        raise ValueError("entry must name the room place CPAP hose")
+    if "bit your cheek" not in line:
+        raise ValueError("entry must name the bite spot bit your cheek")
     return line
 
 
